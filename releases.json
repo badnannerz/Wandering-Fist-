@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "game": "fighting",
+  "latest_local_version": "0.392",
+  "latest_published_version": null,
+  "releases": [
+    {
+      "version": "0.392",
+      "tag": "fighting-v0.392",
+      "notes": "Original user-uploaded fighting baseline",
+      "status": "local-verified-upload-pending",
+      "html": {
+        "name": "wandering-fist-fighting-v0.392.html",
+        "bytes": 127194005,
+        "sha256": "356495f52dc977fe7a81124e84ee05b7a98d326eb821b1b0f0a2f80d12309012"
+      }
+    }
+  ],
+  "missing": [],
+  "deployment": {
+    "cloudflare": "not configured",
+    "play_url": null
+  }
+}
