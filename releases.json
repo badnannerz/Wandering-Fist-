@@ -2,23 +2,29 @@
   "schema": 1,
   "game": "fighting",
   "latest_local_version": "0.392",
-  "latest_published_version": null,
+  "latest_published_version": "0.392",
   "releases": [
     {
       "version": "0.392",
       "tag": "fighting-v0.392",
       "notes": "Original user-uploaded fighting baseline",
-      "status": "local-verified-upload-pending",
+      "status": "cloudflare-web-published",
       "html": {
         "name": "wandering-fist-fighting-v0.392.html",
         "bytes": 127194005,
         "sha256": "356495f52dc977fe7a81124e84ee05b7a98d326eb821b1b0f0a2f80d12309012"
+      },
+      "deployment": {
+        "source_commit": "cccfe7fa382ff8621c9c64e99c2f747515669406",
+        "html_bytes": 1951316,
+        "html_sha256": "5ad33d164ba12cdd06b3bbbefaeb30141260e9b55b82d4044f2da4f40d14c56e",
+        "tested": "Chrome live title, roster, stage, training, Quick Jab 5 damage; Android and multiplayer not tested"
       }
     }
   ],
   "missing": [],
   "deployment": {
-    "cloudflare": "not configured",
-    "play_url": null
+    "cloudflare": "verified live",
+    "play_url": "https://wandering-fist.sjanke1108.workers.dev/"
   }
 }
