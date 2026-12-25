@@ -1,0 +1,103 @@
+{
+  "version": "0.392",
+  "total": 127194005,
+  "sha256": "356495f52dc977fe7a81124e84ee05b7a98d326eb821b1b0f0a2f80d12309012",
+  "parts": [
+    {
+      "path": "/_chunks/00.bin",
+      "size": 8388608,
+      "sha256": "9d2065cdd07e41cf12f93db38b2c912706fb87e2f581c1b1b4a81a6e2765ba61",
+      "gitsha": "59956085cd265b1410a49d403c225afc25112479"
+    },
+    {
+      "path": "/_chunks/01.bin",
+      "size": 8388608,
+      "sha256": "852a38bb9ade104e09b664faa64782020f6eba4629ae812e3e63f8c01c271393",
+      "gitsha": "357fb8bff48ce7ee7eaac83b6eb26512e3f28ce0"
+    },
+    {
+      "path": "/_chunks/02.bin",
+      "size": 8388608,
+      "sha256": "b5d3e0bf3fe661941c196b0496933f1345eba28e4300ce43080331082d4cd723",
+      "gitsha": "39b27be3c26ad1e62459a97dafdc93a7b467002d"
+    },
+    {
+      "path": "/_chunks/03.bin",
+      "size": 8388608,
+      "sha256": "cd6153b22a8a41096ec1ed0b172fd06b202cee38db77bb2ae11bbafa8f5430dd",
+      "gitsha": "01e1007e6ff5766091cf671706f9d173f73d8699"
+    },
+    {
+      "path": "/_chunks/04.bin",
+      "size": 8388608,
+      "sha256": "c03d806166b65f4bf4f8ad9c74fd72f3b58ccf8f60dfc8ebcdc561d18fd44b70",
+      "gitsha": "2074c02c2947be8ca906de610e4b8a2872f2d212"
+    },
+    {
+      "path": "/_chunks/05.bin",
+      "size": 8388608,
+      "sha256": "401e622b626ee3afe790f7a2fc28bbb2cd91e1926de2ca80223ba7f648b56855",
+      "gitsha": "7e8c5cf6731b0d4d5be6feae29e78ad1b77b611f"
+    },
+    {
+      "path": "/_chunks/06.bin",
+      "size": 8388608,
+      "sha256": "5a7f0a1b4f743b90b01183d39c4cdf17c7f001072db7e360057dd6826a49af81",
+      "gitsha": "9d6d83f0a1ec0da4dc2c070f9c48183a6d8a2f14"
+    },
+    {
+      "path": "/_chunks/07.bin",
+      "size": 8388608,
+      "sha256": "7d92c97f7d93a8068e0d968bb9f4995cbdc23cef408bfed553cad4803900ce44",
+      "gitsha": "68c77719e86c7a3b7e53d8eefad90d8d4239bcb3"
+    },
+    {
+      "path": "/_chunks/08.bin",
+      "size": 8388608,
+      "sha256": "a3a27fd4893144aa240bb11aed74eb7c1e8fc9f3254a12ea4fa184bf8bb15056",
+      "gitsha": "ae15c9ac4f9eae32606839ceac1873b281fd5808"
+    },
+    {
+      "path": "/_chunks/09.bin",
+      "size": 8388608,
+      "sha256": "700ea57d651ed04abc7e73ad5be2b2f184cb162f1571d2b2cf22e85ed990131e",
+      "gitsha": "2e31a8720ad0ab8da389897558a952198d069263"
+    },
+    {
+      "path": "/_chunks/10.bin",
+      "size": 8388608,
+      "sha256": "bbdfedc2796d760622ea3f2474d904ede8c44325c9e32cec6118fd4163ee708b",
+      "gitsha": "9fdb4a2f6229efdcd9982f855f82e89d3ffb0ff5"
+    },
+    {
+      "path": "/_chunks/11.bin",
+      "size": 8388608,
+      "sha256": "f71dad29095ba46f6c8a47412141cd3c8ab0ba62becd6a81c444875ff7314c30",
+      "gitsha": "d7e3362a1536787a52f8aa3904577bef0ee5a338"
+    },
+    {
+      "path": "/_chunks/12.bin",
+      "size": 8388608,
+      "sha256": "dda5bd55e6e568ca69c4b40f8854bc9b746cbf2b7f6da4014ef309d4510bc5a5",
+      "gitsha": "303062e98118f55b049c37b620e3f76361bf9b0e"
+    },
+    {
+      "path": "/_chunks/13.bin",
+      "size": 8388608,
+      "sha256": "903776e0b580513f74e85ec70e8d1c272e5734973c7659b4a4aaab39d4e756df",
+      "gitsha": "4913ca33bdf94d57c2862ecd5c59ca626ba57dbf"
+    },
+    {
+      "path": "/_chunks/14.bin",
+      "size": 8388608,
+      "sha256": "0f85816f1a0327bad2c35bfd67580bbd554f4ed7ef95723cc38b97734382b7a5",
+      "gitsha": "e03af5798f4c9b68691ad55c61dfab9890ed141a"
+    },
+    {
+      "path": "/_chunks/15.bin",
+      "size": 1364885,
+      "sha256": "f456c1d6f705dbab632e5906839437d579b9c4f4afd709a5683c5f865149f1dc",
+      "gitsha": "4a319d92e4b54c01d3487f8172574c20f9915d58"
+    }
+  ]
+}
