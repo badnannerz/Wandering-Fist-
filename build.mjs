@@ -11,6 +11,8 @@ const original=Buffer.concat(manifest.parts.map(p=>{
 assert.equal(original.length,manifest.total);assert.equal(sha(original),manifest.sha256);
 let html=original.toString('utf8');
 assert.equal(Buffer.from(html).compare(original),0,'original UTF8 roundtrip');
+assert.equal(html.split('<head>').length,2,'head declaration');
+html=html.replace('<head>','<head><meta charset="utf-8">');
 const out='dist';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(path.join(out,'media'),{recursive:true});
 const media=new Map();let direct=0,bare=0;
 function saveMedia(encoded,extension){
